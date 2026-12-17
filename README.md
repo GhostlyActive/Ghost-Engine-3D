@@ -42,7 +42,7 @@ The engine grew step by step. It began with colored shapes, then came the first 
 
 <p align="center">
   <img src="Media/Rendering_Steps.png" alt="The same temple in four steps. 1: only the lines between the corners. 2: a gray picture in which near parts are bright and distant ones are dark. 3: the temple with a marble texture. 4: the finished temple, with a bright front and dark sides."><br>
-  <sub>The four steps, shown with a simplified temple and calculated with the formulas of the engine</sub>
+  <sub>The four steps, shown with the temple from this repository and calculated with the formulas of the engine</sub>
 </p>
 
 This happens for every single frame:
@@ -83,10 +83,9 @@ You need Windows and Visual Studio 2019 with the workload *Desktop development w
 
 1. Clone the repository and open [`Ghost_Engine_3D/DirectXGame.sln`](Ghost_Engine_3D/DirectXGame.sln).
 2. Select **Debug** and **x64** at the top. The other configurations are not set up for the libraries.
-3. Add a 3D model as described below.
-4. Press F5.
+3. Press F5.
 
-**The temple is not included.** The engine loads the file `temple.obj` when it starts, and crashes if it is missing. Save any model under this name in the folder `Ghost_Engine_3D/Graphics/Objects`. The file must contain texture coordinates and normals. In Blender, for example, both can be selected when you export it.
+**Using your own model:** The engine loads the file [`temple.obj`](Ghost_Engine_3D/Graphics/Objects/temple.obj) when it starts. It is a simple temple that looks similar to the one in the videos. Replace it with your own model, but keep the name. The file must contain a single object with texture coordinates and normals. In Blender, for example, both can be selected when you export it. If the file is missing, the engine crashes.
 
 To use another file name or another texture, change the two paths in `AppWindow::onCreate` in [`AppWindow.cpp`](Ghost_Engine_3D/AppWindow.cpp).
 

@@ -44,6 +44,7 @@ Ghost_Engine_3D/x64/Debug/TextureShader.obj
 *.db-wal
 *.opendb
 *.obj
+!Ghost_Engine_3D/Graphics/Objects/*.obj
 *.log
 Ghost_Engine_3D/x64/Release/DirectXGame.tlog/CL.command.1.tlog
 *.tlog

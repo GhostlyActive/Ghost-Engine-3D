@@ -76,14 +76,14 @@ private:
 	ConstantType* m_ct;
 
 private:
-	long m_old_delta;
-	long m_new_delta;
-	float m_delta_time;		// difference between old and new time
+	long m_old_delta = 0;
+	long m_new_delta = 0;
+	float m_delta_time = 0.0f;		// difference between old and new time
 
-	float m_delta_pos;
-	float m_delta_scale;
-	float m_delta_rot;
+	float m_delta_pos = 0.0f;
+	float m_delta_scale = 0.0f;
+	float m_delta_rot = 0.0f;
 
-	float m_light_rotation;
+	float m_light_rotation = 0.0f;
 };
 
