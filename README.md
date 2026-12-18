@@ -1,6 +1,6 @@
 # Ghost Engine 3D
 
-A small 3D engine for Windows, written in C++ with DirectX 11. It loads a 3D model from a file, covers it with a texture and lights it, and you can fly around it with a camera.
+A small 3D engine for Windows, written in C+&NoBreak;+ with DirectX 11. It loads a 3D model from a file, covers it with a texture and lights it, and you can fly around it with a camera.
 
 <p align="center">
   <img src="Media/Ghost_Engine_3D_Mesh.gif" width="690" alt="The camera flies towards a temple made of marble, goes up the steps and moves through it between the columns"><br>
@@ -79,7 +79,7 @@ The windows at the top contain sliders for the position of the camera, the color
 
 ## Building it
 
-You need Windows and Visual Studio 2019 with the workload *Desktop development with C++*. All libraries are included in this repository.
+You need Windows and Visual Studio 2019 with the workload *Desktop development with C+&NoBreak;+*. All libraries are included in this repository.
 
 1. Clone the repository and open [`Ghost_Engine_3D/DirectXGame.sln`](Ghost_Engine_3D/DirectXGame.sln).
 2. Select **Debug** and **x64** at the top. The other configurations are not set up for the libraries.
@@ -112,7 +112,7 @@ A good starting point is `AppWindow::onUpdate`. It shows one complete frame from
 
 ## Sources
 
-The foundation follows the [C++ 3D Game Tutorial Series](https://github.com/PardCode/CPP-3D-Game-Tutorial-Series) by PardCode, from the window to the swap chain, the buffers, the shaders and the transformations. The second source was the book *Introduction to 3D Game Programming with DirectX 11* by [Frank D. Luna](http://www.d3dcoder.net/).
+The foundation follows the [C+&NoBreak;+ 3D Game Tutorial Series](https://github.com/PardCode/CPP-3D-Game-Tutorial-Series) by PardCode, from the window to the swap chain, the buffers, the shaders and the transformations. The second source was the book *Introduction to 3D Game Programming with DirectX 11* by [Frank D. Luna](http://www.d3dcoder.net/).
 
 Three libraries are used: [Dear ImGui](https://github.com/ocornut/imgui) for the user interface, [DirectXTex](https://github.com/microsoft/DirectXTex) for textures, and [tinyobjloader](https://github.com/tinyobjloader/tinyobjloader) for 3D models.
 
